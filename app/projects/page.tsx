@@ -14,6 +14,8 @@ const ProjectPage = () => {
 		workItems,
 		projectsHeader,
 		projectItems,
+		experimentsHeader,
+		experimentItems,
 	} = content.page.projects;
 
 	return (
@@ -35,6 +37,12 @@ const ProjectPage = () => {
 			<section>
 				<h2>{projectsHeader}</h2>
 				{projectItems.map((props, index) => (
+					<ProjectItem key={index} {...props} />
+				))}
+			</section>
+			<section>
+				<h2>{experimentsHeader}</h2>
+				{experimentItems.map((props, index) => (
 					<ProjectItem key={index} {...props} />
 				))}
 			</section>

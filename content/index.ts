@@ -28,6 +28,7 @@ import Tetr48Desktop from '@/public/tetr48-desktop.jpg';
 import Tetr48Mobile1 from '@/public/tetr48-mobile-1.jpg';
 import Tetr48Mobile2 from '@/public/tetr48-mobile-2.jpg';
 import Tetr48Mobile3 from '@/public/tetr48-mobile-3.jpg';
+import MyspaceLogo from '@/public/myspace-logo.jpg';
 
 const email = 'adamjwehunt@gmail.com';
 
@@ -351,6 +352,27 @@ export const content = {
 					description: [
 						"Developed and launched a custom art storefront integrated with [Shopify](https://www.shopify.com 'Shopify'), supporting product variants, print-on-demand fulfillment, and online sales",
 						'Built to help an independent artist (my wife!) manage and grow her business, from gallery to checkout',
+					],
+				},
+			],
+			experimentsHeader: 'Experiments',
+			experimentItems: [
+				{
+					title: 'Tom’s MySpace, Fading',
+					subtitle: 'A MySpace profile with dementia',
+					image: {
+						src: MyspaceLogo,
+						width: 64,
+						height: 64,
+						alt: 'Tom from MySpace',
+					},
+					siteLink: 'https://adamjwehunt.github.io/toms-myspace-page/',
+					githubLink: 'https://github.com/adamjwehunt/toms-myspace-page',
+					tech: ['HTML', 'CSS', 'JavaScript'],
+					description: [
+						"A fork of a static recreation of [Tom’s MySpace page](https://web.archive.org/web/20060423020134/myspace.com/tom 'Tom’s MySpace on archive.org') that slowly forgets itself as you scroll",
+						'Words drift out one at a time, photos blur away, and the old MySpace blue washes out, leaving only feelings and small handwritten reminders where the memories were',
+						'Scrolling back up doesn’t bring anything back, and neither does a reload: the forgetting is saved in localStorage',
 					],
 				},
 				{
