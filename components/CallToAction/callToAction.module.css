@@ -5,3 +5,37 @@
 	opacity: 0.85;
 	font-size: 1.25rem;
 }
+
+.wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.studio {
+	max-width: var(--home-item-max-width);
+	text-align: center;
+	color: var(--home-greeting-color) !important;
+	opacity: 0.7;
+	font-size: 0.95rem;
+}
+
+.studioLink {
+	display: inline-block;
+	color: var(--header-color);
+	text-decoration: none;
+	border-bottom: 1px dashed currentColor;
+	transition: transform 0.16s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+
+.studioLink:hover {
+	transform: translateX(3px);
+	border-bottom-style: solid;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.studioLink {
+		transition: none;
+	}
+}

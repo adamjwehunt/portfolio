@@ -8,13 +8,19 @@ import styles from './callToAction.module.css';
 export const CallToAction = () => {
 	const {
 		page: {
-			home: { callToAction1 },
+			home: { callToAction1, studioLink, studioLinkText, studioText },
 		},
 	} = content;
 
 	return (
-		<p className={classNames(styles.callToAction, shareTechMono.className)}>
-			{callToAction1}
-		</p>
+		<div className={classNames(styles.wrapper, shareTechMono.className)}>
+			<p className={styles.callToAction}>{callToAction1}</p>
+			<p className={styles.studio}>
+				{studioText}{' '}
+				<a className={styles.studioLink} href={studioLink}>
+					{studioLinkText}
+				</a>
+			</p>
+		</div>
 	);
 };

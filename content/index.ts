@@ -94,6 +94,9 @@ export const content = {
 				'Software engineer. Building for the web, TV, and whatever comes next.',
 			callToAction1:
 				'*Seeking projects with locals and friendlies, please reach out 👇',
+			studioText: 'Need a website or store? My studio:',
+			studioLinkText: 'Ideal Criteria →',
+			studioLink: 'https://idealcriteria.com',
 		},
 		journal: {
 			linkText: 'Journal',
@@ -356,6 +359,7 @@ export const content = {
 					description: [
 						"Developed and launched a custom art storefront integrated with [Shopify](https://www.shopify.com 'Shopify'), supporting product variants, print-on-demand fulfillment, and online sales",
 						'Built to help an independent artist (my wife!) manage and grow her business, from gallery to checkout',
+						"Now the flagship project of [Ideal Criteria](https://idealcriteria.com 'Ideal Criteria'), my small studio for websites, online stores and streaming apps",
 					],
 				},
 			],
