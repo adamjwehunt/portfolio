@@ -29,6 +29,10 @@ import Tetr48Mobile1 from '@/public/tetr48-mobile-1.jpg';
 import Tetr48Mobile2 from '@/public/tetr48-mobile-2.jpg';
 import Tetr48Mobile3 from '@/public/tetr48-mobile-3.jpg';
 import MyspaceLogo from '@/public/myspace-logo.jpg';
+import MyspaceDesktop from '@/public/myspace-desktop.jpg';
+import MyspaceMobile1 from '@/public/myspace-mobile-1.jpg';
+import MyspaceMobile2 from '@/public/myspace-mobile-2.jpg';
+import MyspaceMobile3 from '@/public/myspace-mobile-3.jpg';
 
 const email = 'adamjwehunt@gmail.com';
 
@@ -365,6 +369,34 @@ export const content = {
 						width: 64,
 						height: 64,
 						alt: 'Tom from MySpace',
+					},
+					images: {
+						desktop: {
+							src: MyspaceDesktop,
+							width: 483,
+							height: 320,
+							alt: 'Tom’s MySpace profile halfway faded, with handwritten reminders',
+						},
+						mobile: [
+							{
+								src: MyspaceMobile1,
+								width: 148,
+								height: 320,
+								alt: 'Tom’s MySpace profile on mobile before it fades',
+							},
+							{
+								src: MyspaceMobile2,
+								width: 148,
+								height: 320,
+								alt: 'Tom’s MySpace profile on mobile as words drift away',
+							},
+							{
+								src: MyspaceMobile3,
+								width: 148,
+								height: 320,
+								alt: 'Tom’s MySpace profile on mobile, mostly forgotten',
+							},
+						],
 					},
 					siteLink: 'https://adamjwehunt.github.io/toms-myspace-page/',
 					githubLink: 'https://github.com/adamjwehunt/toms-myspace-page',
