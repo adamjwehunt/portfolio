@@ -97,3 +97,22 @@ $border-radius: 12px;
 		border-bottom-right-radius: $border-radius;
 	}
 }
+
+// Screenshots lift a little on hover.
+.desktopImage,
+.mobileImages img {
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.desktopImage:hover,
+.mobileImages img:hover {
+	transform: translateY(-4px) rotate(-0.5deg);
+	box-shadow: 0 14px 28px -18px rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.desktopImage,
+	.mobileImages img {
+		transition: none;
+	}
+}
