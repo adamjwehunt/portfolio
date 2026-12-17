@@ -12,7 +12,7 @@ import styles from './page.module.scss';
 const Home = () => {
 	const {
 		page: {
-			home: { greeting, aboutMe, subtitle },
+			home: { greeting, aboutMe },
 			journal,
 			projects,
 			about,
@@ -25,7 +25,6 @@ const Home = () => {
 				<div className={styles.greeting}>{greeting}</div>
 				<Name className={styles.name} />
 				<div className={styles.aboutMe}>{aboutMe}</div>
-				<p className={styles.subtitle}>{subtitle}</p>
 			</header>
 			<nav className={styles.buttons}>
 				<Button

@@ -89,12 +89,8 @@ export const content = {
 	page: {
 		home: {
 			greeting: 'Hello, my name is',
-			aboutMe: "Let's code something*.",
-			subtitle:
-				'Software engineer. Building for the web, TV, and whatever comes next.',
-			callToAction1:
-				'*Seeking projects with locals and friendlies, please reach out 👇',
-			studioText: 'Need a website or store? My studio:',
+			aboutMe: "Let's code something.",
+			studioText: 'Need a website or store?',
 			studioLinkText: 'Ideal Criteria →',
 			studioLink: 'https://idealcriteria.com',
 		},
