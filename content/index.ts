@@ -28,6 +28,16 @@ import Tetr48Desktop from '@/public/tetr48-desktop.jpg';
 import Tetr48Mobile1 from '@/public/tetr48-mobile-1.jpg';
 import Tetr48Mobile2 from '@/public/tetr48-mobile-2.jpg';
 import Tetr48Mobile3 from '@/public/tetr48-mobile-3.jpg';
+import IdealCriteriaLogo from '@/public/idealcriteria-logo.png';
+import IdealCriteriaDesktop from '@/public/idealcriteria-desktop.jpg';
+import IdealCriteriaMobile1 from '@/public/idealcriteria-mobile-1.jpg';
+import IdealCriteriaMobile2 from '@/public/idealcriteria-mobile-2.jpg';
+import IdealCriteriaMobile3 from '@/public/idealcriteria-mobile-3.jpg';
+import SlightDelightLogo from '@/public/slightdelight-logo.png';
+import SlightDelightDesktop from '@/public/slightdelight-desktop.jpg';
+import SlightDelightMobile1 from '@/public/slightdelight-mobile-1.jpg';
+import SlightDelightMobile2 from '@/public/slightdelight-mobile-2.jpg';
+import SlightDelightMobile3 from '@/public/slightdelight-mobile-3.jpg';
 import MyspaceLogo from '@/public/myspace-logo.jpg';
 import MyspaceDesktop from '@/public/myspace-desktop.jpg';
 import MyspaceMobile1 from '@/public/myspace-mobile-1.jpg';
@@ -356,6 +366,97 @@ export const content = {
 						"Developed and launched a custom art storefront integrated with [Shopify](https://www.shopify.com 'Shopify'), supporting product variants, print-on-demand fulfillment, and online sales",
 						'Built to help an independent artist (my wife!) manage and grow her business, from gallery to checkout',
 						"Now the flagship project of [Ideal Criteria](https://idealcriteria.com 'Ideal Criteria'), my small studio for websites, online stores and streaming apps",
+					],
+				},
+				{
+					title: 'Ideal Criteria',
+					subtitle: 'My studio’s website',
+					image: {
+						src: IdealCriteriaLogo,
+						width: 64,
+						height: 64,
+						alt: 'Ideal Criteria',
+					},
+					images: {
+						desktop: {
+							src: IdealCriteriaDesktop,
+							width: 483,
+							height: 320,
+							alt: 'Ideal Criteria homepage on desktop',
+						},
+						mobile: [
+							{
+								src: IdealCriteriaMobile1,
+								width: 148,
+								height: 320,
+								alt: 'Ideal Criteria homepage on mobile',
+							},
+							{
+								src: IdealCriteriaMobile2,
+								width: 148,
+								height: 320,
+								alt: 'Ideal Criteria About page on mobile',
+							},
+							{
+								src: IdealCriteriaMobile3,
+								width: 148,
+								height: 320,
+								alt: 'Marisa Rivera Art case study on mobile',
+							},
+						],
+					},
+					siteLink: 'https://idealcriteria.com',
+					tech: ['Next.js', 'TypeScript', 'Cloudflare Workers'],
+					description: [
+						"The website for [Ideal Criteria](https://idealcriteria.com 'Ideal Criteria'), my small studio for websites, online stores and streaming apps",
+						'Statically exported Next.js on Cloudflare, with structured data, landing pages for Roku help and leaving Etsy, and a page for a local newspaper ad',
+						'Yes, I named it Ideal Criteria. No, I will not be explaining that 😐',
+					],
+				},
+				{
+					title: 'Slight Delight',
+					subtitle: 'Free streaming for classic sci-fi and cult movies',
+					image: {
+						src: SlightDelightLogo,
+						width: 64,
+						height: 64,
+						alt: 'Slight Delight',
+					},
+					images: {
+						desktop: {
+							src: SlightDelightDesktop,
+							width: 483,
+							height: 320,
+							alt: 'Slight Delight homepage on desktop',
+						},
+						mobile: [
+							{
+								src: SlightDelightMobile1,
+								width: 148,
+								height: 320,
+								alt: 'Slight Delight homepage on mobile',
+							},
+							{
+								src: SlightDelightMobile2,
+								width: 148,
+								height: 320,
+								alt: 'Slight Delight title page for A Trip to the Moon on mobile',
+							},
+							{
+								src: SlightDelightMobile3,
+								width: 148,
+								height: 320,
+								alt: 'Slight Delight genre rows on mobile',
+							},
+						],
+					},
+					siteLink: 'https://slightdelight.com',
+					tech: ['AWS S3', 'CloudFront'],
+					// TODO(Adam): add the frontend framework; only the hosting could be verified from the live site.
+					description: [
+						'A free streaming service for public-domain sci-fi, cult movies and old serials: killer shrews, radar men and a 1902 trip to the Moon 🚀',
+						'Built end to end: the name and brand, the catalog, title pages, search, a personal list, the player and the hosting',
+						'Started in December 2026 and very much a work in progress. One day I’d love to open it up to artists and independent filmmakers',
 					],
 				},
 			],
